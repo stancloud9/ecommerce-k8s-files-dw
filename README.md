@@ -23,10 +23,10 @@ Argo CD with Kustomize.
 | URL | Service | Login |
 |---|---|---|
 | https://shop.stanleyunue.online | Shop (flags at `/feature`, Locust at `/loadgen/`, AI chat at `/chatbot/`) | public |
-| https://grafana.digitalwitch.online | Grafana | Grafana admin (`grafana-admin` Secret) |
-| https://jaeger.digitalwitch.online | Jaeger | basic auth |
-| https://prometheus.digitalwitch.online | Prometheus | basic auth |
-| https://logs.digitalwitch.online | OpenSearch Dashboards | basic auth |
+| https://grafana.stanleyunue.online | Grafana | Grafana admin (`grafana-admin` Secret) |
+| https://jaeger.stanleyunue.online | Jaeger | basic auth |
+| https://prometheus.stanleyunue.online | Prometheus | basic auth |
+| https://logs.stanleyunue.online | OpenSearch Dashboards | basic auth |
 
 ## Prerequisites (EKS Terraform project)
 
