@@ -32,6 +32,9 @@ spec:
         app: load-generator
     spec:
       enableServiceLinks: false
+      nodeSelector:
+        eks.amazonaws.com/nodegroup: stancloud-eks-flex-nodes-multi-az
+        topology.kubernetes.io/zone: us-east-2a
       containers:
         - name: load-generator
           image: 910965283770.dkr.ecr.us-east-2.amazonaws.com/ecommerce/load-generator:latest
